@@ -80,6 +80,7 @@ profile steam-game-proton @{proton_dirs}proton flags=(attach_disconnected) {
   owner @{share_dirs}/config/ r,
   owner @{share_dirs}/config/config.vdf.async@{pid}.tmp rw,
   owner @{share_dirs}/config/config.vdf rwk,
+  owner @{share_dirs}/config/virtualgamepadinfo.txt r,
   owner @{share_dirs}/logs/*.txt rwk,
   owner @{share_dirs}/userdata/ r,
   owner @{share_dirs}/userdata/*/*gcache/{,**} rw,
@@ -134,7 +135,7 @@ profile steam-game-proton @{proton_dirs}proton flags=(attach_disconnected) {
   owner @{run}/host/user-fonts-cache/@{hex32}-le32d4.cache-@{int} r,
   owner @{run}/host/user-share/icons/** r,
   owner @{run}/pressure-vessel/Xauthority r,
-  owner @{run}/user/@{uid}/orcexec.@{rand6} rw,
+  owner @{run}/user/@{uid}/orcexec.@{rand6} rwm,
 
       @{PROC}/ r,
       @{PROC}/1/maps r,
@@ -160,7 +161,7 @@ profile steam-game-proton @{proton_dirs}proton flags=(attach_disconnected) {
 
   owner @{att}@{tmp}/steam_chrome_overlay_uid@{uid}_spid@{pid} rw,
   owner @{tmp}/eac_wine_pid_* rw,
-  owner @{tmp}/orcexec.@{rand6} rw,
+  owner @{tmp}/orcexec.@{rand6} rwm,
 
   owner /var/pressure-vessel/ldso/ld.so.cache r,
 
