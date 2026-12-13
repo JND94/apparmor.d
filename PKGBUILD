@@ -9,7 +9,7 @@ pkgname=(
   apparmor.d-base
   apparmor.d-tools
 )
-pkgver=0.4917.0
+pkgver=0.4918.0
 pkgrel=1
 pkgdesc="Full set of apparmor profiles"
 arch=('x86_64' 'armv6h' 'armv7h' 'aarch64')
@@ -35,7 +35,7 @@ build() {
 }
 
 package_apparmor.d() {
-  depends=('apparmor' 'apparmor.d-base' 'apparmor.d-tools')
+  depends+=("apparmor.d-base>=$pkgver" "apparmor.d-tools>=$pkgver")
   arch=("any")
   cd "$srcdir/$pkgbase"
   just destdir="$pkgdir" install-profiles
