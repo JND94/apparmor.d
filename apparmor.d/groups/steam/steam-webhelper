@@ -72,7 +72,7 @@ profile steam-webhelper @{share_dirs}/steamrt64/steamwebhelper flags=(attach_dis
   owner @{share_dirs}/public/steam_tray_posix.png rk,
   owner @{share_dirs}/steamrt64/chrome*.pak r,
   owner @{share_dirs}/steamrt64/locales/*.pak r,
-  owner @{share_dirs}/steamrt64/.cef-dev-tools-size.vdf rw,
+  owner @{share_dirs}/steamrt64/.cef-dev-tools-size.vdf rwk,
 
   owner @{run}/pressure-vessel/pulse/config rk,
 
